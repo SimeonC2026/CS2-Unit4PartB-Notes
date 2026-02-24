@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class Main {
 
    public static void main(String []args) {
@@ -22,7 +24,41 @@ public class Main {
       String stringyNums2 = "13";
       int parsedI = Integer.parseInt(stringyNums2);
       System.out.println(parsedI);
+      // 4.8 ARRAYLIST
+      /* ArrayList is a RE-SIZABLE collection
+         You can ADD or REMOVE items from lists!
+         ArrayList is MUTABLE (can change during run)
+      */
 
+         // ArrayList<Type> name = new ArrayList<Type>();
+
+         ArrayList<String> toDo = new ArrayList<String>();
+         // For numbers, must use WRAPPER classes (not primitives!)
+         ArrayList<Integer> intList = new ArrayList<Integer>();
+         ArrayList<Double> doubList = new ArrayList<Double>();
+         
+         // ARRAYLIST METHODS (assume "list" is an ArrayList)
+         
+         // list.size() returns an int
+         // the number of items in the list
+         int numTasks = toDo.size();
+         System.out.println("Number of items on To Do list:" + numTasks);
+
+         // list.add( obj ) appends the obj to end of list
+         // returns a boolean, but that's not important
+         toDo.add( "Put mail cards in the mailbox" );
+         toDo.add( "Complete your homework assignments" );
+         toDo.add( "Take dog out for a walk around the block" );
+         // check size after adding stuff
+         System.out.println("Number of items after adding: " + toDo.size() );
+         System.out.println( toDo ); // ArrayList has a nice toString method!!!
+
+         // list.add( index, obj ) inserts the obj
+         // AT a specific INDEX! (position)
+         toDo.add( 1, "Grade homework" );
+         System.out.println( toDo );
+         // REMEMBER that indexes start at 0
+         // so 1 means we added to the SECOND spot
 
    }
 }
